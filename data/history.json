@@ -712,5 +712,28 @@
   },
   "spend_counter": null,
   "generated_at": "2026-12-25T00:35:51Z"
+ },
+ {
+  "date": "2026-12-25",
+  "questions": 0,
+  "outcomes": {},
+  "abstained": 0,
+  "topic_lists": 0,
+  "crisis": {
+   "full": 0,
+   "note": 0
+  },
+  "languages": {},
+  "inr_total": 0.0,
+  "inr_per_question": null,
+  "steps": {},
+  "providers": {},
+  "time_s": {
+   "mean": null,
+   "p50": null,
+   "p95": null
+  },
+  "spend_counter": null,
+  "generated_at": "2026-12-26T00:28:20Z"
  }
 ]
